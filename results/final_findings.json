@@ -1,0 +1,13 @@
+{
+  "n_proteins": 20,
+  "n_localizations": 4,
+  "silhouette_score": -0.0940655991435051,
+  "kruskal_wallis_p": 0.8480997690359845,
+  "pca_variance_2d": 0.4847111776471138,
+  "mean_within_distances": {
+    "inner_membrane": 4.349211789847805,
+    "intermembrane_space": 2.4849006717515074,
+    "matrix": 3.2911060663137963,
+    "outer_membrane": 4.0571051377138065
+  }
+}

@@ -1,0 +1,32 @@
+# Core dependencies for PLM Organelle Targeting Project
+# Python 3.8+ required
+
+# Deep Learning & PLM
+torch>=2.0.0
+fair-esm==2.0.0  # Meta's ESM implementation
+
+# Data Processing
+pandas>=1.5.0
+numpy>=1.23.0
+biopython>=1.81  # For sequence handling
+
+# Machine Learning
+scikit-learn>=1.3.0
+umap-learn>=0.5.3  # For dimensionality reduction
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+plotly>=5.14.0  # For interactive plots
+
+# Utilities
+tqdm>=4.65.0  # Progress bars
+jupyter>=1.0.0  # For notebooks
+ipywidgets>=8.0.0  # For interactive notebooks
+
+# Statistical Analysis
+scipy>=1.10.0
+statsmodels>=0.14.0
+
+# Optional but recommended
+wandb>=0.15.0  # For experiment tracking (optional)

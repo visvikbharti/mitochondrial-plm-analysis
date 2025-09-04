@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+title: Protein Language Models for Mitochondrial Targeting Analysis
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Vishal
+    family-names: Bharti
+    email: vishalvikashbharti@gmail.com
+    affiliation: CSIR-Institute of Genomics and Integrative Biology
+    orcid: 'https://orcid.org/0000-0000-0000-0000'
+  - given-names: Debojyoti
+    family-names: Chakraborty
+    affiliation: CSIR-Institute of Genomics and Integrative Biology
+    role: Supervisor
+identifiers:
+  - type: url
+    value: 'https://github.com/visvikbharti/mitochondrial-plm-analysis'
+repository-code: 'https://github.com/visvikbharti/mitochondrial-plm-analysis'
+abstract: >-
+  Analysis of mitochondrial protein targeting sequences using
+  ESM-2 protein language models. Demonstrates that pre-trained
+  PLMs capture biologically meaningful patterns in subcellular
+  localization without task-specific fine-tuning. Key finding:
+  Intermembrane space proteins cluster tightly (d=2.48) while
+  membrane proteins show high diversity (d>4.0).
+keywords:
+  - protein language models
+  - ESM-2
+  - mitochondrial targeting
+  - subcellular localization
+  - computational biology
+  - deep learning
+license: MIT
+version: 1.0.0
+date-released: '2025-09-05'
+conference:
+  name: "EMBO India Lecture Course"
+  title: "Structure, Function, and Quality Control of Proteins in Cell Organelles"
+  date-start: 2025-11-10
+  date-end: 2025-11-14
+  location: "CSIR-CCMB, Hyderabad, India"
